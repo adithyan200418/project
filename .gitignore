@@ -1,0 +1,14 @@
+# Power BI temporary and cache files
+*.tmp
+*.pbitmp
+*.abf
+*.backup
+~*
+
+# Windows thumbnail files
+Thumbs.db
+Desktop.ini
+
+# IDE & OS files
+.DS_Store
+.vscode/

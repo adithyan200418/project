@@ -1,0 +1,7 @@
+# Treat Power BI files as binary
+*.pbix binary
+*.pbit binary
+
+# Text files
+*.md text eol=lf
+*.json text eol=lf
